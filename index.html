@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>اختبر معلوماتك</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #eef2ff;
+            color: #1e293b;
+        }
+
+        header {
+            background: #1e3a8a;
+            color: white;
+            text-align: center;
+            padding: 30px 15px;
+        }
+
+        header h1 {
+            margin: 0 0 10px;
+        }
+
+        .container {
+            max-width: 750px;
+            margin: 30px auto;
+            padding: 25px;
+        }
+
+        .intro, .question, #result {
+            background: white;
+            padding: 22px;
+            border-radius: 12px;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 12px #00000010;
+        }
+
+        .question h3 {
+            margin-top: 0;
+            color: #1e3a8a;
+        }
+
+        .option {
+            display: block;
+            background: #f8fafc;
+            padding: 13px;
+            margin: 10px 0;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        .option:hover {
+            background: #dbeafe;
+        }
+
+        input[type="radio"] {
+            margin-left: 8px;
+        }
+
+        button {
+            width: 100%;
+            padding: 15px;
+            border: none;
+            border-radius: 8px;
+            background: #2563eb;
+            color: white;
+            font-size: 18px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #1d4ed8;
+        }
+
+        #result {
+            display: none;
+            text-align: center;
+            font-size: 20px;
+            border: 2px solid #2563eb;
+        }
+
+        #result h2 {
+            color: #1e3a8a;
+        }
+
+        .correct {
+            color: #15803d;
+        }
+
+        .wrong {
+            color: #dc2626;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #64748b;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                padding: 15px;
+                margin: 15px auto;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>اختبر معلوماتك</h1>
+    <p>اختبار التقنية الرقمية - الصف الأول الثانوي</p>
+</header>
+
+<main class="container">
+
+    <div class="intro">
+        <h2>مرحبًا بك في الاختبار</h2>
+        <p>أجب عن جميع الأسئلة، ثم اضغط على زر إنهاء الاختبار لمعرفة درجتك.</p>
+        <p>عدد الأسئلة: 5 | الدرجة الكاملة: 5</p>
+    </div>
+
+    <form id="quizForm">
+
+        <div class="question">
+            <h3>السؤال الأول</h3>
+            <p>ما اللغة المستخدمة لإنشاء هيكل صفحات الويب؟</p>
+
+            <label class="option">
+                <input type="radio" name="q1" value="a">
+                لغة ترميز النص التشعبي
+            </label>
+
+            <label class="option">
+                <input type="radio" name="q1" value="b">
+                لغة تنسيق صفحات الويب
+            </label>
+
+            <label class="option">
+                <input type="radio" name="q1" value="c">
+                لغة جافا سكريبت
+            </label>
+        </div>
+
+        <div class="question">
+            <h3>السؤال الثاني</h3>
+            <p>ما اللغة المستخدمة لتنسيق صفحات الويب؟</p>
+
+            <label class="option">
+                <input type="radio" name="q2" value="a">
+                لغة بايثون
+            </label>
+
+            <label class="option">
+                <input type="radio" name="q2" value="b">
+                لغة تنسيق صفحات الويب
+            </label>
+
+            <label class="option">
+                <input type="radio" name="q2" value="c">
+                لغة ترميز النص التشعبي
+            </label>
+        </div>
+
+        <div class="question">
+            <h3>السؤال الثالث</h3>
+            <p>ما اللغة المستخدمة لإضافة التفاعل إلى صفحات الويب؟</p>
+
+            <label class="option">
+                <input type="radio" name="q3" value="a">
+                لغة HTML
+            </label>
+
+            <label class="option">
+                <input type="radio" name="q3" value="b">
+                لغة CSS
+            </label>
+
+            <label class="option">
+                <input type="radio" name="q3" value="c">
+                لغة جافا سكريبت
+            </label>
+        </div>
+
+        <div class="question">
+            <h3>السؤال الرابع</h3>
+            <p>ما المقصود بالذكاء الاصطناعي؟</p>
+
+            <label class="option">
+                <input type="radio" name="q4" value="a">
+                قدرة الأنظمة على محاكاة بعض قدرات الذكاء البشري
+            </label>
+
+            <label class="option">
+                <input type="radio" name="q4" value="b">
+                جهاز يستخدم للطباعة فقط
+            </label>
+
+            <label class="option">
+                <input type="radio" name="q4" value="c">
+                برنامج لتنسيق النصوص فقط
+            </label>
+        </div>
+
+        <div class="question">
+            <h3>السؤال الخامس</h3>
+            <p>أي مما يلي يعد مثالًا على إنترنت الأشياء؟</p>
+
+            <label class="option">
+                <input type="radio" name="q5" value="a">
+                كتاب ورقي
+            </label>
+
+            <label class="option">
+                <input type="radio" name="q5" value="b">
+                مصباح ذكي يمكن التحكم فيه عبر الإنترنت
+            </label>
+
+            <label class="option">
+                <input type="radio" name="q5" value="c">
+                قلم رصاص
+            </label>
+        </div>
+
+        <button type="submit">إنهاء الاختبار وإظهار الدرجة</button>
+
+    </form>
+
+   <div id="result" aria-live="polite">
+    <h2>نتيجتك</h2>
+    <p id="score"></p>
+    <p id="message"></p>
+
+    <div id="corrections"></div>
+</div>
+</main>
+
+<footer>
+    موقع اختبر معلوماتك © 2026
+</footer>
+
+<script>
+   const form = document.getElementById("quizForm");
+const result = document.getElementById("result");
+const scoreText = document.getElementById("score");
+const message = document.getElementById("message");
+const corrections = document.getElementById("corrections");
+
+const answers = {
+    q1: "a",
+    q2: "b",
+    q3: "c",
+    q4: "a",
+    q5: "b"
+};
+
+const correctAnswersText = {
+    q1: "لغة ترميز النص التشعبي (HTML)",
+    q2: "لغة تنسيق صفحات الويب (CSS)",
+    q3: "لغة جافا سكريبت (JavaScript)",
+    q4: "قدرة الأنظمة على محاكاة بعض قدرات الذكاء البشري",
+    q5: "مصباح ذكي يمكن التحكم فيه عبر الإنترنت"
+};
+
+form.addEventListener("submit", function(event) {
+    event.preventDefault();
+
+    let score = 0;
+    let unanswered = 0;
+
+    corrections.innerHTML = "";
+
+    for (let question in answers) {
+        const selected = form.querySelector(
+            `input[name="${question}"]:checked`
+        );
+
+        if (!selected) {
+            unanswered++;
+        }
+    }
+
+    if (unanswered > 0) {
+        alert("فضلاً، أجب عن جميع الأسئلة قبل إنهاء الاختبار.");
+        return;
+    }
+
+    for (let question in answers) {
+        const selected = form.querySelector(
+            `input[name="${question}"]:checked`
+        );
+
+        const questionDiv = selected.closest(".question");
+        const correct = selected.value === answers[question];
+
+        const feedback = document.createElement("p");
+
+        if (correct) {
+            score++;
+
+            feedback.textContent = "إجابتك صحيحة ✓";
+            feedback.style.color = "green";
+        } else {
+            feedback.textContent =
+                "إجابتك خاطئة ✗ — الإجابة الصحيحة: " +
+                correctAnswersText[question];
+
+            feedback.style.color = "red";
+        }
+
+        questionDiv.appendChild(feedback);
+    }
+
+    const total = Object.keys(answers).length;
+    const percentage = Math.round((score / total) * 100);
+
+    scoreText.textContent =
+        "درجتك: " + score + " من " + total +
+        " (" + percentage + "%)";
+
+    message.textContent =
+        score === total ? "ممتاز! جميع إجاباتك صحيحة." :
+        score >= 3 ? "أحسنت! يمكنك تحسين نتيجتك بالمراجعة." :
+        "حاول مرة أخرى وراجع المعلومات.";
+
+    result.style.display = "block";
+    result.scrollIntoView({ behavior: "smooth" });
+});
+</script>
+
+</body>
+</html>
